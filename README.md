@@ -1,6 +1,6 @@
 # Udo Sassik
 
-**AI Engineer Professional · AI Prompt Engineer Mastery · Google AI Professional · Project Manager**
+**AI Engineer Professional · AI Prompt Engineer Mastery · Google AI Professional · Project Manager · AI Native Engineer**
 
 📍 Philippines
 
@@ -30,6 +30,7 @@ Every measurement claim of the IRON1-ESFQ project is publicly verifiable:
 - AI Engineer Professional
 - AI Prompt Engineer Mastery
 - Google AI Professional
+- AI Native Engineer
 
 ### Tools & Environment
 
